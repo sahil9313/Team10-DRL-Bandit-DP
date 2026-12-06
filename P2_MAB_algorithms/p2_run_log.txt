@@ -1,0 +1,12 @@
+G=10 L=4 M=14 possible arms=56 valid arms K=55
+empty arms: [4]
+cluster edges: [1.000000e+00 9.630000e+00 4.729000e+01 8.301000e+01 2.276811e+04]
+mu*=1.0 optimal arm_index=[2]
+eps_greedy_0.01    reward   49458.6 ±   14.4  regret     541.1 ±   14.0  %opt  98.91%
+eps_greedy_0.05    reward   47511.8 ±   39.0  regret    2489.5 ±   41.1  %opt  95.00%
+eps_greedy_0.10    reward   45080.8 ±   52.7  regret    4919.4 ±   51.1  %opt  90.11%
+ucb_c2.0           reward   47773.4 ±    3.0  regret    2227.4 ±    5.8  %opt  95.52%
+ucb_c1.0           reward   49402.8 ±    0.8  regret     597.3 ±    1.6  %opt  98.80%
+random_baseline    reward    1137.2 ±   23.9  regret   48875.5 ±   25.5  %opt   1.77%
+total runtime: 30.0s
+saved p2_results/*.csv + summary_results.csv
