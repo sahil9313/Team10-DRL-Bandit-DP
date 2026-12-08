@@ -1,0 +1,10 @@
+# datasets (download from the course Drive links, see data/README.md)
+data/*.csv
+
+# IDE / OS / Python
+.idea/
+.vscode/
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+.venv/

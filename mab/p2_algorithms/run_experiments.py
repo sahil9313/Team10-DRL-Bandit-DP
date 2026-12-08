@@ -56,7 +56,7 @@ def load_and_prepare():
     arm_ids: sorted valid arm_index values. arm_labels: list of np.uint8
     fraud-label arrays aligned with arm_ids. mu: np.array aligned likewise.
     """
-    df = pd.read_csv(os.path.join(HERE, "fraud_dataset_combined.csv"),
+    df = pd.read_csv(os.environ.get("FRAUD_CSV", os.path.join(HERE, "..", "..", "data", "fraudDataset.csv")),
                      index_col=0)
     # Drop personal information before processing (spec section 1).
     keep = ["amt", "category", "is_fraud"]

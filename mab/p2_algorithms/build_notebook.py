@@ -6,7 +6,7 @@ import os
 import nbformat as nbf
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-NB_PATH = os.path.join(HERE, "P2_MAB_algorithms.ipynb")
+NB_PATH = os.path.join(HERE, "mab_p2_eps_greedy_ucb.ipynb")
 
 MD_TITLE = """# ZG512 Lab Assignment 1 — Part 1 (MAB): P2 — MAB Algorithms (Tasks 3 & 4)
 
@@ -54,7 +54,7 @@ HERE = os.getcwd()       # notebook lives in the goal files folder
 # Load the combined dataset (built by concatenating the 4 shared parts,
 # 555,719 rows, index 0..555,718). If it is missing, rebuild it from the
 # four part files.
-COMBINED = os.path.join(HERE, "fraud_dataset_combined.csv")
+COMBINED = os.environ.get("FRAUD_CSV", os.path.join("..", "..", "data", "fraudDataset.csv"))   # repo data/ folder; override with FRAUD_CSV
 if not os.path.exists(COMBINED):
     import glob
     parts = sorted(glob.glob(os.path.join(HERE, "fraudDataset-part-*.csv")))
